@@ -1,7 +1,7 @@
 # 🛒 Bill-Before-Bin: Embedded Self-Checkout Trolley with Anti-Insertion Control
 
 <p align="center">
-  <img src="screenshots/prototype.jpg" alt="Bill-Before-Bin Prototype" width="650">
+  <img width="1448" height="1086" alt="Image" src="https://github.com/user-attachments/assets/1651567f-2823-4b70-8d9e-ec9ea55119b0" />
 </p>
 
 <p align="center">
@@ -79,7 +79,7 @@ This project provides an automated and secure self-checkout trolley solution.
 ## 🖼️ Project Images
 
 ### 🛒 Prototype Model
-![Prototype](screenshots/prototype.jpg)
+![Prototype](<img width="1448" height="1086" alt="Image" src="https://github.com/user-attachments/assets/1651567f-2823-4b70-8d9e-ec9ea55119b0" />)
 
 ### 🔌 Hardware Setup
 ![Hardware Setup](screenshots/hardware-setup.jpg)
