@@ -1,4 +1,4 @@
-# 🛒 Bill-Before-Bin: Embedded Self-Checkout Trolley with Anti-Insertion Control
+<img width="1538" height="1022" alt="image" src="https://github.com/user-attachments/assets/0f97768b-5fcb-47cf-b1f6-dd011f508fce" /># 🛒 Bill-Before-Bin: Embedded Self-Checkout Trolley with Anti-Insertion Control
 
 <p align="center">
   <img width="1448" height="1086" alt="Image" src="https://github.com/user-attachments/assets/1651567f-2823-4b70-8d9e-ec9ea55119b0" />
@@ -97,13 +97,13 @@ This project provides an automated and secure self-checkout trolley solution.
 <img width="545" height="490" alt="Image" src="https://github.com/user-attachments/assets/fb213070-ae05-4389-8a55-ab2c51231ffd" />
 
 ### 🖥️ LCD Output
-![LCD Output](screenshots/lcd-output.jpg)
+<img width="1800" height="2400" alt="Image" src="https://github.com/user-attachments/assets/dbd36979-ee32-439d-bf05-c75d5edf4b9d" />
 
 ### 📦 Barcode Scanning Process
-![Barcode Scanning](screenshots/barcode-scanning.jpg)
+<img width="1536" height="725" alt="Image" src="https://github.com/user-attachments/assets/0cabe8bc-342e-440c-b709-c3efe26fd388" />
 
 ### 📊 Excel Billing Output
-![Excel Billing Output](screenshots/excel-output.png)
+<img width="1536" height="725" alt="Image" src="https://github.com/user-attachments/assets/0cabe8bc-342e-440c-b709-c3efe26fd388" />
 
 ---
 
