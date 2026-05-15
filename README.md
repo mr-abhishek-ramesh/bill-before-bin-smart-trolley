@@ -79,19 +79,22 @@ This project provides an automated and secure self-checkout trolley solution.
 ## 🖼️ Project Images
 
 ### 🛒 Prototype Model
-![Prototype](<img width="1448" height="1086" alt="Image" src="https://github.com/user-attachments/assets/1651567f-2823-4b70-8d9e-ec9ea55119b0" />)
+<img width="1448" height="1086" alt="Image" src="https://github.com/user-attachments/assets/99f59492-98a5-44c7-8f11-34f766e95f29" />
 
 ### 🔌 Hardware Setup
-![Hardware Setup](screenshots/hardware-setup.jpg)
+<img width="1402" height="1122" alt="Image" src="https://github.com/user-attachments/assets/594bd9f5-a6b4-4058-b26c-979eb7eb593d" />
+
 
 ### 🔧 Circuit Diagram
-![Circuit Diagram](screenshots/circuit-diagram.png)
+<img width="744" height="462" alt="Image" src="https://github.com/user-attachments/assets/69955cc5-aea8-4e70-8ccf-06778de2fa58" />
+
 
 ### 📊 Block Diagram
-![Block Diagram](screenshots/block-diagram.png)
+<img width="667" height="458" alt="Image" src="https://github.com/user-attachments/assets/a50fb587-26a7-4ad2-9233-5fec9f0d4f70" />
+
 
 ### 🔄 Flowchart
-![Flowchart](screenshots/flowchart.png)
+<img width="545" height="490" alt="Image" src="https://github.com/user-attachments/assets/fb213070-ae05-4389-8a55-ab2c51231ffd" />
 
 ### 🖥️ LCD Output
 ![LCD Output](screenshots/lcd-output.jpg)
